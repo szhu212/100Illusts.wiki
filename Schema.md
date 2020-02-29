@@ -9,54 +9,76 @@
 | `created_at `     | datetime  | not null                  |
 | `updated_at`     | datetime  | not null                  |
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
 # Posts
 | column name           | data type | details                 |
 |-----------------------|:---------:|-------------------------|
-| id                    |  integer  | not null, primary key   |
-| title                 |   string  | not null                |
-| author_id             |   string  | not null                |
-| num_views             |  integer  | not null                |
-| equipment_or_material |   string  |                         |
-| editor's choice       |  boolean  | not null, default false |
-| created_at            |  datetime | not null                |
-| updated_at            |  datetime | not null                |
+| `id`                    |  integer  | not null, primary key   |
+| `title     `            |   string  | not null                |
+|` author_id `            |   string  | not null, foreign key    |
+| `num_views  `           |  integer  | not null                |
+| `equipment_or_material` |   string  |                         |
+| `editor's choice   `    |  boolean  | not null, default false |
+| `created_at   `         |  datetime | not null                |
+| `updated_at`            |  datetime | not null                |
 
-3. Follows
+* `author_id` references users
+* index on `author_id`
+
+# Follows
 | column name | data type | details          |
 |-------------|:---------:|------------------|
-| follower_id |  integer  | not null, unique |
-| followed_id |  integer  | not null, unique |
-| created_at  |  datetime | not null         |
-| updated_at  |  datetime | not null         |
+| `id`        |  integer  | not null, primary key   |
+| `follower_id` |  integer  | not null, unique, foreign key|
+| `followed_user_id` |  integer  | not null, unique, foreign key |
+| `created_at`  |  datetime | not null         |
+| `updated_at ` |  datetime | not null         |
 
-4. Likes
+* `follower_id` references users
+* `followed_user_id` references users
+
+# Likes
 | column name | data type | details          |
 |-------------|:---------:|------------------|
-| liker_id    |  integer  | not null, unique |
-| post_id     |  integer  | not null, unique |
-| created_at  |  datetime | not null         |
-| updated_at  |  datetime | not null         |
+| `id`        |  integer  | not null, primary key   |
+| `liker_id `   |  integer  | not null, unique, foreign key |
+| `post_id `    |  integer  | not null, unique, foreign key |
+|` created_at ` |  datetime | not null         |
+| `updated_at`  |  datetime | not null         |
 
-5. Comments
+* `liker_id `references users
+* `post_id ` references posts
+
+# Comments
 | column name | data type | details          |
 |-------------|:---------:|------------------|
-| body        |   string  | not null         |
-| liker_id    |  integer  | not null, unique |
-| post_id     |  integer  | not null, unique |
-| created_at  |  datetime | not null         |
-| updated_at  |  datetime | not null         |
+| `id`        |  integer  | not null, primary key   |
+| `body   `     |   string  | not null         |
+| `post_id`     |  integer  | not null, unique, foreign key |
+| `created_at`  |  datetime | not null         |
+| `updated_at`  |  datetime | not null         |
 
-6. Tags
+* `post_id ` references posts
+
+# Tags
 | column name | data type | details            |
 |-------------|:---------:|--------------------|
-| body        |   string  | not null, limit 20 |
-| created_at  |  datetime | not null           |
-| updated_at  |  datetime | not null           |
+| `id`        |  integer  | not null, primary key   |
+| `body`        |   string  | not null, limit 20 |
+| `created_at`  |  datetime | not null           |
+| `updated_at`  |  datetime | not null           |
 
-7.Taggings
+# Taggings
 | column name | data type | details            |
 |-------------|:---------:|--------------------|
-| tag_id      |  integer  | not null, limit 20 |
-| post_id     |  integer  | not null, limit 20 |
-| created_at  |  datetime | not null           |
-| updated_at  |  datetime | not null           |
+| `id`        |  integer  | not null, primary key   |
+| `tag_id `     |  integer  | not null, limit 20, foreign key |
+| `post_id `    |  integer  | not null, limit 20, foreign key |
+| `created_at`  |  datetime | not null           |
+| `updated_at`  |  datetime | not null           |
+
+* `tag_id ` references tags
+* `post_id ` references posts
