@@ -33,7 +33,7 @@
 * PATCH /api/tags/:id - edit a tag
 * DELETE /api/tags/:id - delete a tag
 
-##Taggings (Bonus)
+## Taggings (Bonus)
 * POST /api/posts/:post_id/taggings - add a tag to a post
 * DELETE /api/posts/:post_id/taggings/:taggings_id - remove a tag from a post
 
