@@ -13,8 +13,8 @@
 * Logged in users can 'like' posts and 'follow' users
 * The like count is displayed for each post, and follow count is displayed for each user
 5. Home Feed and Profile Page(03/09/2020, 3 days)
-* Users have a private dashboard of other user's chirps
-* Users have a public profile of their own chirps
+* Home Feed has a list of users' posts
+* Users have a public profile of their own posts
 6. Search Users (03/12/2020, 1 day)
 * Users can search for other users through text to see that user's profile
 7. Production README (03/13/2020, 0.5 days)
