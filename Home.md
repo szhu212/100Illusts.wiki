@@ -1,7 +1,7 @@
 Welcome to the 500Illusts wiki!
 
 * [MVP list](https://github.com/szhu212/500Illusts/wiki/MVP-List)
-* Schema
-* Sample State
-* Frontend routes and components
-* Backend routes
+* [Schema](https://github.com/szhu212/500Illusts/wiki/Schema)
+* [Sample State](https://github.com/szhu212/500Illusts/wiki/Sample-State)
+* [Frontend Routes](https://github.com/szhu212/500Illusts/wiki/FrontEnd-Routes)
+* [Backend Routes](https://github.com/szhu212/500Illusts/wiki/Backend-Routes)
