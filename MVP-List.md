@@ -19,4 +19,6 @@
 * Users can search for other users through text to see that user's profile
 7. Production README (03/13/2020, 0.5 days)
 8. Bonus: Tags
-   Will work on tags if time permits
+* Will work on tags if time permits
+9. Comments
+* Will add comments at a later time
