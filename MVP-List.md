@@ -5,7 +5,7 @@
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating posts & likes)
-3. Posts (03/06/2020, 1 days)
+3. Posts (03/06/2020, 1 day)
 * Logged in users can create Posts
 * Users can view a list posts
 * Logged in users can edit existing posts
