@@ -7,23 +7,13 @@
         description: "Did a quick sketch of the Banana Parfait from Amausaan",
         authorId: 2,
         num_views: 231,
-        
+        equipment_or_material: "digital",
+        editor's_choice: "false"
       },
+    users: {
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
-    },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
+        username: "sweet_tooth",
         authoredChirpIds: [1, 3],        
       },
       25: {
