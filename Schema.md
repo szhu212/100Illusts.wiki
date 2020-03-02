@@ -58,10 +58,12 @@
 | `id`        |  integer  | not null, primary key   |
 | `body   `     |   string  | not null         |
 | `post_id`     |  integer  | not null, unique, foreign key |
+| `author_id`     |  integer  | not null, unique, foreign key |
 | `created_at`  |  datetime | not null         |
 | `updated_at`  |  datetime | not null         |
 
 * `post_id ` references posts
+* `author_id ` references users
 
 # Tags
 | column name | data type | details            |
