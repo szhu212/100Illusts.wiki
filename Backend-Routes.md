@@ -26,6 +26,14 @@
 * POST /api/users/:user_id/follows - follow an user
 * DELETE /api/users/:user_id/follows - unfollow an user
 
-## comments
-* POST /api/posts/:post_id/comments - create a comment
-* DELETE /api/posts/:post_id/com - unlike a post
+## comments (Optional)
+
+## Tags (Bonus)
+* POST /api/tags - create a tag
+* PATCH /api/tags/:id - edit a tag
+* DELETE /api/tags/:id - delete a tag
+
+##Taggings (Bonus)
+* POST /api/posts/:post_id/taggings - add a tag to a post
+* DELETE /api/posts/:post_id/taggings/:taggings_id - remove a tag from a post
+
