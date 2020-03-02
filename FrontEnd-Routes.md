@@ -15,7 +15,7 @@ Root
 * * SessionForm
 * /signup
 * * SessionForm
-* /feed
+* /discover
 * * PostIndex
 * * PostIndexItem
 * /users/:userId
