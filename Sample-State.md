@@ -44,8 +44,8 @@
         likerId: 2,
         chirpId: 2,
       },
-  },
-   Follow:{
+   },
+    Follow:{
       1: {
         id: 1,
         followerId: 4,
@@ -66,7 +66,7 @@
         body:"oil",
       },
      },
-  Taggings:{
+    Taggings:{
       30: { 
         id: 30,
         postId: 2,
