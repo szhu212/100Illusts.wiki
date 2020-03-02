@@ -2,21 +2,21 @@
 
 1. Hosting on Heroku (03/03/2020)
 2. New account creation, login, and guest/demo login (03/04/2020, 2 days)
-Users can sign up, sign in, log out
-Users can use a demo login to try the site
-Users can't use certain features without logging in (creating posts & likes)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating posts & likes)
 3. Posts (03/06/2020, 1 days)
-Logged in users can create Posts
-Users can view a list posts
-Logged in users can edit existing posts
+* Logged in users can create Posts
+* Users can view a list posts
+* Logged in users can edit existing posts
 4. Likes and Follows (03/07/2020, 3 days, including the weekend)
-Logged in users can 'like' posts and 'follow' users
-The like count is displayed for each chirp, and follow count is displayed for each user
+* Logged in users can 'like' posts and 'follow' users
+* The like count is displayed for each post, and follow count is displayed for each user
 5. Home Feed and Profile Page(03/09/2020, 3 days)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
+* Users have a private dashboard of other user's chirps
+* Users have a public profile of their own chirps
 6. Search Users (03/12/2020, 1 day)
-Users can search for other users through text to see that user's profile
+* Users can search for other users through text to see that user's profile
 7. Production README (03/13/2020, 0.5 days)
 8. Bonus: Tags
    Will work on tags if time permits
