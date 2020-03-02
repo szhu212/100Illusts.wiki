@@ -13,8 +13,8 @@ other users and leave comments to other users' works.
 4. Likes and Follows (03/07/2020, 3 days, including the weekend)
 * Logged in users can 'like' posts and 'follow' users
 * The like count is displayed for each post, and follow count is displayed for each user
-5. Home Feed and Profile Page(03/09/2020, 3 days)
-* Home Feed has a list of users' posts
+5. Discovery (home feed) and Profile Page(03/09/2020, 3 days)
+* Discovery has a list of recommended posts
 * Users have a public profile of their own posts
 6. Search Users (03/12/2020, 1 day)
 * Users can search for other users through text to see that user's profile
