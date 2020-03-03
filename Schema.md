@@ -19,7 +19,6 @@
 | `id`                    |  integer  | not null, primary key   |
 | `title     `            |   string  | not null                |
 |` author_id `            |   string  | not null, foreign key    |
-| `num_views  `           |  integer  | not null                |
 | `equipment_or_material` |   string  |                         |
 | `editor's choice   `    |  boolean  | not null, default false |
 | `created_at   `         |  datetime | not null                |
