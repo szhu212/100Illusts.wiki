@@ -25,13 +25,11 @@
         id: 2,
         username: "sweet_tooth",
         email:"st31@gmail.com",
-        authoredPostIds:[1],       
       },
       4: {
         id: 4,
         username: "Marie_P",
-        email:"mariep10@gmail.com",
-        authoredPostIds:[2],       
+        email:"mariep10@gmail.com",      
       },
       
     },
@@ -42,7 +40,7 @@
       },
       11: {
         likerId: 2,
-        chirpId: 2,
+        postId: 2,
       },
    },
     Follow:{
