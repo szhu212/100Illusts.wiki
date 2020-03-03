@@ -1,6 +1,6 @@
 Welcome to the 1000Illusts wiki!
 
-1000Illusts Design Documents
+# 1000Illusts Design Documents
 
 [1000Illusts Live](https://github.com/szhu212/500Illusts/wiki/Home)
 
