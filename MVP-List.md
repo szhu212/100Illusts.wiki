@@ -17,8 +17,8 @@ other users and leave comments to other users' works.
 * Discovery has a list of recommended pictures
 ## 6. Profile Page (03/11/2020, 1 day)
 * Users have a public profile of their own pictures
-## 6. Search Users (03/12/2020, 1 day)
+## 7. Search Users (03/12/2020, 1 day)
 * Users can search for other users through text to see that user's profile
-## 7. Production README (03/13/2020, 0.5 days)
-## 8. Bonus: Tags
+## 8. Production README (03/13/2020, 0.5 days)
+## 9. Bonus: Tags
 * Will work on tags if time permits
