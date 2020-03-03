@@ -33,7 +33,7 @@
       },
       
     },
-    Likes: {
+    likes: {
       10: {
         likerId: 4,
         pictureId: 1,
@@ -43,13 +43,13 @@
         pictureId: 2,
       },
    },
-    Tags:{
+    tags:{
       20: { 
         id: 20,
         body:"oil",
       },
      },
-    Taggings:{
+    taggings:{
       30: { 
         id: 30,
         postId: 2,
