@@ -11,16 +11,16 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-## posts 
-* GET /api/posts - returns relevant posts (filtered by data/params)
-* GET /api/posts/:id - returns post
-* POST /api/posts - creates a post
-* PATCH /api/posts/:id - edit a post
-* DELETE /api/posts/:id - remove a post
+## pictures 
+* GET /api/pictures - returns relevant pictures (filtered by data/params)
+* GET /api/pictures/:id - returns pictures
+* POST /api/pictures - creates a pictures
+* PATCH /api/pictures/:id - edit a pictures
+* DELETE /api/pictures/:id - remove a pictures
 
 ## likes
-* POST /api/posts/:post_id/likes - like a post
-* DELETE /api/posts/:post_id/likes - unlike a post
+* POST /api/pictures/:pictures_id/likes - like a pictures
+* DELETE /api/pictures/:pictures_id/likes - unlike a pictures
 
 ## follows
 * POST /api/users/:user_id/follows - follow an user
