@@ -25,11 +25,13 @@
         id: 2,
         username: "sweet_tooth",
         email:"st31@gmail.com",
+        postByUser [1],
       },
-      4: {
+      4: {  
         id: 4,
         username: "Marie_P",
-        email:"mariep10@gmail.com",      
+        email:"mariep10@gmail.com", 
+        postByUser [2],     
       },
       
     },
