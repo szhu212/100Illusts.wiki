@@ -12,9 +12,9 @@ The following routes, defined in App, will render components between NavBar and 
 * /
   *  Splash
 * /login
-  *  SessionForm
+  *  LoginForm
 * /signup
-  *  SessionForm
+  *  SignupForm
 * /discover
   *  PostIndex
   *  PostIndexItem
