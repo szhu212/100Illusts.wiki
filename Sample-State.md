@@ -1,7 +1,7 @@
 ```javascript
 {
   entities: {
-    posts: {
+    pictures: {
       1: {
         id: 1,
         title: "Banana Parfait"
@@ -25,41 +25,24 @@
         id: 2,
         username: "sweet_tooth",
         email:"st31@gmail.com",
-        postByUser [1],
       },
       4: {  
         id: 4,
         username: "Marie_P",
-        email:"mariep10@gmail.com", 
-        postByUser [2],     
+        email:"mariep10@gmail.com",    
       },
       
     },
     Likes: {
       10: {
         likerId: 4,
-        postId: 1,
+        pictureId: 1,
       },
       11: {
         likerId: 2,
-        postId: 2,
+        pictureId: 2,
       },
    },
-    Follow:{
-      1: {
-        id: 1,
-        followerId: 4,
-        followedUserId:2,
-     },
-   },
-    Comments:{
-      20: { 
-        id: 20,
-        body: "Sooo pretty! Love your paintings!",
-        authorId: 4,
-        PostId: 2,
-      },
-    },
     Tags:{
       20: { 
         id: 20,
@@ -78,5 +61,8 @@
     login: ["Incorrect username/password combination"],
     PostForm: ["Post body cannot be blank"],
   },
-  session: { currentUserId: 2 }
+  ui: {
+    loading: true/false
+  },
+  session: { currentUserId: 2 },
 }
