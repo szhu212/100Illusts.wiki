@@ -38,7 +38,7 @@
 | `updated_at`  |  datetime | not null         |
 
 * `liker_id `references users
-* `picture_id ` references posts
+* `picture_id ` references pictures
 
 # Comments
 | column name | data type | details          |
@@ -50,7 +50,7 @@
 | `created_at`  |  datetime | not null         |
 | `updated_at`  |  datetime | not null         |
 
-* `picture_id ` references posts
+* `picture_id ` references pictures
 * `author_id ` references users
 
 # Tags
@@ -71,4 +71,4 @@
 | `updated_at`  |  datetime | not null           |
 
 * `tag_id ` references tags
-* `picture_id ` references posts
+* `picture_id ` references pictures
