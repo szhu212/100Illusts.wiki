@@ -3,28 +3,28 @@ Frontend Routes
 Our components are organized as follows:
 
 * Root
-* * App
-    *   NavBar
-    *    (main component goes here)
-    *    Footer
+    * App
+    * NavBar
+    * (main component goes here)
+    *  Footer
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /
-* * Splash
+  *  Splash
 * /login
-* * SessionForm
+  *  SessionForm
 * /signup
-* * SessionForm
+  *  SessionForm
 * /discover
-* * PostIndex
-* * PostIndexItem
+  *  PostIndex
+  *  PostIndexItem
 * /users/:userId
-* * ProfileComponent
-* * PostIndex
-* * PostIndexItem
+   *  ProfileComponent
+   *  PostIndex
+   *  PostIndexItem
 * /posts/new
-* * PostForm
+   *  PostForm
 *  /posts/:postsId
-* * PostShow
+   *  PostShow
 * /posts/:postId/edit
-* * PostForm
+   *  PostForm
