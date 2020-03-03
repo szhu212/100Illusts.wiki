@@ -1,5 +1,7 @@
 Welcome to the 500Illusts wiki!
 
+1000Illusts Live
+
 * [MVP list](https://github.com/szhu212/500Illusts/wiki/MVP-List)
 * [Schema](https://github.com/szhu212/500Illusts/wiki/Schema)
 * [Sample State](https://github.com/szhu212/500Illusts/wiki/Sample-State)
