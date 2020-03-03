@@ -34,6 +34,6 @@
 * DELETE /api/tags/:id - delete a tag
 
 ## Taggings (Bonus)
-* POST /api/posts/:post_id/taggings - add a tag to a post
-* DELETE /api/posts/:post_id/taggings/:taggings_id - remove a tag from a post
+* POST /api/posts/:picture_id/taggings - add a tag to a post
+* DELETE /api/posts/:picture_id/taggings/:taggings_id - remove a tag from a post
 
