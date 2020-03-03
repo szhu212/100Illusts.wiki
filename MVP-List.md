@@ -10,7 +10,7 @@ other users and leave comments to other users' works.
 * Logged in users can post pictures
 * Users can view a list of pictures
 * Logged in users can edit his/her posted pictures
-## 4. Likes (03/07/2020, 3 days, including the weekend)
+## 4. Likes (03/07/2020, 2 days)
 * Logged in users can 'like' posts
 * The like count is displayed for each post
 ## 5. Discovery (home feed) (03/09/2020, 2 day)
