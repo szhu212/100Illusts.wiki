@@ -1,6 +1,6 @@
 Welcome to the 500Illusts wiki!
 
-1000Illusts Live
+[1000Illusts Live](https://github.com/szhu212/500Illusts/wiki/Home)
 
 * [MVP list](https://github.com/szhu212/500Illusts/wiki/MVP-List)
 * [Schema](https://github.com/szhu212/500Illusts/wiki/Schema)
