@@ -18,7 +18,7 @@
 |-----------------------|:---------:|-------------------------|
 | `id`                    |  integer  | not null, primary key   |
 | `title     `            |   string  | not null                |
-|` author_id `            |   string  | not null, foreign key    |
+|` author_id `            |   integer  | not null, foreign key    |
 | `equipment_or_material` |   string  |                         |
 | `editor's choice   `    |  boolean  | not null, default false |
 | `created_at   `         |  datetime | not null                |
