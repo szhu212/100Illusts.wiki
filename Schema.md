@@ -20,7 +20,7 @@
 | `title     `            |   string  | not null                |
 |` author_id `            |   integer  | not null, foreign key    |
 | `equipment_or_material` |   string  |                         |
-| `editor's choice   `    |  boolean  | not null, default false |
+| `editors_choice   `    |  boolean  | not null, default false |
 | `created_at   `         |  datetime | not null                |
 | `updated_at`            |  datetime | not null                |
 
