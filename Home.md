@@ -1,8 +1,8 @@
 Welcome to the 1000Illusts wiki!
 
-# 1000Illusts Design Documents
+# 100Illusts Design Documents
 
-[1000Illusts Live](https://github.com/szhu212/500Illusts/wiki/Home)
+[100Illusts Live](https://github.com/szhu212/500Illusts/wiki/Home)
 
 * [MVP list](https://github.com/szhu212/500Illusts/wiki/MVP-List)
 * [Schema](https://github.com/szhu212/500Illusts/wiki/Schema)
