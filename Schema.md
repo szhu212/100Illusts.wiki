@@ -19,7 +19,7 @@
 | `id`                    |  integer  | not null, primary key   |
 | `title     `            |   string  | not null                |
 | `description     `      |   string  | not null                |
-|` author_id `            |   integer  | not null, foreign key    |
+|` author_id `            |   integer  | not null, foreign key, indexed, unique    |
 | `equipment_or_material` |   string  |                         |
 | `editors_choice   `    |  boolean  | not null, default false |
 | `created_at   `         |  datetime | not null                |
