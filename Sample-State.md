@@ -7,7 +7,6 @@
         title: "Banana Parfait"
         description: "Did a quick sketch of the Banana Parfait from Amausaan",
         authorId: 2,
-        num_views: 231,
         equipment_or_material: "digital",
         editor's_choice: "false",
       },
@@ -16,7 +15,6 @@
         title: "Winter Morning"
         description: "Beautiful winter morning @halfmoon bay",
         authorId: 4,
-        num_views: 16872,
         equipment_or_material: "oil",
         editor's_choice: "true",
       },
