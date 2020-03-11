@@ -16,15 +16,15 @@ The following routes, defined in App, will render components between NavBar and 
 * /signup
   *  SignupForm
 * /discover
-  *  PostIndex
-  *  PostIndexItem
+  *  PictureIndex
+  *  PictureIndexItem
 * /users/:userId
    *  ProfileComponent
    *  PostIndex
    *  PostIndexItem
-* /posts/new
-   *  PostForm
-*  /posts/:postsId
-   *  PostShow
-* /posts/:postId/edit
-   *  PostForm
+* /pictures/new
+   *  PictureForm
+*  /pictures/:picturesId
+   *  PictureShow
+* /pictures/:picturesId/edit
+   *  PictureForm
