@@ -1,4 +1,4 @@
-100Illusts, a 500px clone, is a social media application that allows users to publicly share original illustrations and paintings they created that can be viewed and liked by other users. 
+100Illusts, a 500px clone, is an illustration gallery application that allows users to publicly share original illustrations and paintings they created that can be viewed and liked by other users. 
 
 ## 1. Hosting on Heroku (03/03/2020)
 ## 2. New account creation, login, and guest/demo login (03/04/2020, 2 days)
